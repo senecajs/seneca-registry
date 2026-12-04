@@ -19,3 +19,4 @@ First entry of this change log, and the first release as
   are `seneca` `^4.0.0` only; `prettier` 1 and `coveralls` are removed.
 * `test/example.js` and the README example use `seneca.post` instead of
   seneca-chain. `.travis.yml` (Node.js 4 to 10, Seneca 3) is removed.
+* The repository has an `.nvmrc` that selects Node.js 24.

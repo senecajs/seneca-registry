@@ -20,3 +20,5 @@ First entry of this change log, and the first release as
 * `test/example.js` and the README example use `seneca.post` instead of
   seneca-chain. `.travis.yml` (Node.js 4 to 10, Seneca 3) is removed.
 * The repository has an `.nvmrc` that selects Node.js 24.
+* The tests use `node:assert/strict` instead of `node:assert`. Every
+  check passes unchanged.

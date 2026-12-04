@@ -2,7 +2,7 @@
 'use strict'
 
 const { describe, test } = require('node:test')
-const Assert = require('node:assert')
+const Assert = require('node:assert/strict')
 
 const Seneca = require('seneca')
 
